@@ -1,0 +1,51 @@
+# Sistema de Controle de Horas Trabalhadas
+
+# valor da hora 
+valor_hora = 7.93
+
+total_horas = 0.0
+
+print("=== CONTROLE DE HORAS TRABALHADAS ===")
+
+while True:
+    print("\nMenu:")
+    print("1 - Adicionar horas trabalhadas")
+    print("2 - Ver total de horas")
+    print("3 - Calcular salário")
+    print("4 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1":
+        horas = float(input("Digite as horas trabalhadas no dia: "))
+        
+        if horas < 0:
+            print("Horas inválidas!")
+        else:
+            total_horas += horas
+            print("Horas adicionadas com sucesso!")
+
+    elif opcao == "2":
+        print(f"Total de horas: {total_horas}")
+
+    elif opcao == "3":
+        salario = total_horas * valor_hora
+
+        print(f"Salário bruto: R$ {salario:.2f}")
+
+        # Condição de horas extras
+        if total_horas > 40:
+            bonus = (total_horas - 40) * (valor_hora * 0.5)
+            salario_total = salario + bonus
+            print(f"Horas extras detectadas!")
+            print(f"Bônus: R$ {bonus:.2f}")
+            print(f"Salário total: R$ {salario_total:.2f}")
+        else:
+            print("Sem horas extras.")
+
+    elif opcao == "4":
+        print("Encerrando sistema...")
+        break
+
+    else:
+        print("Opção inválida!")
