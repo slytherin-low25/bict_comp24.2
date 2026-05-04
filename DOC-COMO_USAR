@@ -1,0 +1,68 @@
+Controle de Horas Trabalhadas
+
+📌 Descrição do Programa
+
+Este programa foi desenvolvido em Python com o objetivo de controlar a quantidade de horas trabalhadas por um usuário e calcular seu salário com base em um valor fixo por hora.
+
+O sistema funciona por meio de um menu interativo no terminal, permitindo ao usuário adicionar horas trabalhadas, visualizar o total acumulado e calcular o salário, incluindo um bônus caso haja horas extras (acima de 40 horas semanais).
+
+🧠 Lógica do Programa
+
+O programa utiliza uma estrutura de repetição (`while`) para manter o sistema em execução até que o usuário escolha sair.
+
+As principais etapas da lógica são:
+
+* O sistema apresenta um menu com opções ao usuário.
+* O usuário escolhe uma opção através de entrada de dados (`input`).
+* A escolha é tratada com estruturas condicionais (`if`, `elif`, `else`).
+* Ao adicionar horas:
+
+  * O valor é validado (não pode ser negativo).
+  * As horas são acumuladas em uma variável total.
+* Ao calcular o salário:
+
+  * Multiplica-se o total de horas pelo valor da hora.
+  * Caso ultrapasse 40 horas:
+
+    * Calcula-se o bônus de horas extras (50% a mais por hora excedente).
+* O programa também trata erros de entrada usando `try/except`.
+
+
+
+▶️ Como Executar
+
+1. Instale o Python em seu computador.
+2. Baixe o arquivo `app.py`.
+3. Abra o terminal na pasta onde o arquivo está localizado.
+4. Execute o seguinte comando:
+
+python app.py
+
+ou
+
+python3 app.py
+
+## 💡 Exemplo de Uso
+
+=== CONTROLE DE HORAS TRABALHADAS ===
+
+Menu:
+1 - Adicionar horas trabalhadas
+2 - Ver total de horas
+3 - Calcular salário
+4 - Sair
+
+Escolha uma opção: 1
+Digite as horas trabalhadas no dia: 8
+Horas adicionadas com sucesso!
+
+Escolha uma opção: 1
+Digite as horas trabalhadas no dia: 10
+Horas adicionadas com sucesso!
+
+Escolha uma opção: 2
+Total de horas: 18.0
+
+Escolha uma opção: 3
+Salário bruto: R$ 142.74
+Sem horas extras.
